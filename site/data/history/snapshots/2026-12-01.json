@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "runs": [
+    {
+      "published_at": "2026-12-01T04:31:52+08:00",
+      "scan_generated_at": "2026-11-30T20:31:52.451843",
+      "recommendation_count": 1,
+      "recommendations": [
+        {
+          "market": "CN",
+          "symbol": "603296",
+          "monitor_symbol": "603296.SS",
+          "name": "华勤技术",
+          "signal_stage": "trigger",
+          "stage_label": "右侧触发",
+          "recommend_score": 86.7,
+          "recommend_label": "优先",
+          "last_date": "2026-11-30",
+          "last_close": 71.19,
+          "pattern": "4浪回踩候选",
+          "wave_level": "大级别",
+          "support": 70.9555,
+          "invalid_below": 70.0378,
+          "target_1": 88.19,
+          "target_2": 116.072,
+          "risk_reward": 14.754,
+          "market_context_score": 45.0,
+          "market_context_label": "大盘震荡",
+          "macro_context_score": null,
+          "macro_context_label": "宏观数据缺失",
+          "macro_adjustment": 0.0,
+          "combined_context_score": 45.0,
+          "context_guidance": "环境偏弱·等待强确认",
+          "context_guidance_en": "Weak context · Wait for stronger confirmation"
+        }
+      ],
+      "macro_contexts": []
+    }
+  ]
+}
