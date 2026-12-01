@@ -36,6 +36,41 @@
         }
       ],
       "macro_contexts": []
+    },
+    {
+      "published_at": "2026-12-01T19:09:44+08:00",
+      "scan_generated_at": "2026-12-01T11:09:43.799850",
+      "recommendation_count": 1,
+      "recommendations": [
+        {
+          "market": "US",
+          "symbol": "ILMN",
+          "monitor_symbol": "ILMN",
+          "name": "Illumina, Inc.",
+          "signal_stage": "trigger",
+          "stage_label": "右侧触发",
+          "recommend_score": 85.4,
+          "recommend_label": "优先",
+          "last_date": "2026-11-30",
+          "last_close": 212.99,
+          "pattern": "4浪回踩候选",
+          "wave_level": "中级别",
+          "support": 212.5131,
+          "invalid_below": 205.1,
+          "target_1": 227.69,
+          "target_2": 252.2431,
+          "risk_reward": 1.863,
+          "market_context_score": 10.0,
+          "market_context_label": "大盘偏弱",
+          "macro_context_score": null,
+          "macro_context_label": "宏观数据缺失",
+          "macro_adjustment": 0.0,
+          "combined_context_score": 10.0,
+          "context_guidance": "环境偏弱·等待强确认",
+          "context_guidance_en": "Weak context · Wait for stronger confirmation"
+        }
+      ],
+      "macro_contexts": []
     }
   ]
 }
