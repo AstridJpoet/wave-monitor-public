@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "runs": [
+    {
+      "published_at": "2026-12-02T12:51:36+08:00",
+      "scan_generated_at": "2026-12-02T04:51:36.441384",
+      "recommendation_count": 1,
+      "recommendations": [
+        {
+          "market": "US",
+          "symbol": "GD",
+          "monitor_symbol": "GD",
+          "name": "GD",
+          "signal_stage": "trigger",
+          "stage_label": "右侧触发",
+          "recommend_score": 86.2,
+          "recommend_label": "优先",
+          "last_date": "2026-12-01",
+          "last_close": 368.25,
+          "pattern": "4浪回踩候选",
+          "wave_level": "大级别",
+          "support": 361.961,
+          "invalid_below": 362.3244,
+          "target_1": 393.8725,
+          "target_2": 445.4989,
+          "risk_reward": 4.324,
+          "market_context_score": 35.0,
+          "market_context_label": "大盘偏弱",
+          "macro_context_score": null,
+          "macro_context_label": "宏观数据缺失",
+          "macro_adjustment": 0.0,
+          "combined_context_score": 35.0,
+          "context_guidance": "环境偏弱·等待强确认",
+          "context_guidance_en": "Weak context · Wait for stronger confirmation"
+        }
+      ],
+      "macro_contexts": []
+    }
+  ]
+}
