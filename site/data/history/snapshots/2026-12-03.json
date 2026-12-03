@@ -36,6 +36,13 @@
         }
       ],
       "macro_contexts": []
+    },
+    {
+      "published_at": "2026-12-03T17:21:08+08:00",
+      "scan_generated_at": "2026-12-03T09:21:08.420612",
+      "recommendation_count": 0,
+      "recommendations": [],
+      "macro_contexts": []
     }
   ]
 }
