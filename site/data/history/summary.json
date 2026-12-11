@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T18:43:51+08:00",
+  "updated_at": "2026-12-11T08:32:48+08:00",
   "methodology": {
     "minimum_score": 85.0,
     "eligible_stages": [
@@ -10,8 +10,8 @@
     "episode_gap_days": 7,
     "win_definition": "forward close return > 0"
   },
-  "snapshot_day_count": 98,
-  "snapshot_run_count": 175,
+  "snapshot_day_count": 99,
+  "snapshot_run_count": 176,
   "signal_count": 156,
   "tracking_since": "2026-08-10",
   "horizons": [
@@ -69,6 +69,13 @@
     }
   ],
   "snapshots": [
+    {
+      "date": "2026-12-11",
+      "run_count": 1,
+      "latest_published_at": "2026-12-11T08:32:48+08:00",
+      "recommendation_count": 0,
+      "path": "./data/history/snapshots/2026-12-11.json"
+    },
     {
       "date": "2026-12-10",
       "run_count": 2,
@@ -785,9 +792,9 @@
       "last_seen_at": "2026-12-10T18:43:51+08:00",
       "latest_score": 86.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 346.11999512,
-      "current_return": -1e-08,
+      "latest_date": "2026-12-10",
+      "latest_price": 335.0,
+      "current_return": -0.03212759,
       "outcomes": {},
       "pricing_status": "ready"
     },
@@ -819,9 +826,9 @@
       "last_seen_at": "2026-12-03T01:46:00+08:00",
       "latest_score": 86.2,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 379.42001343,
-      "current_return": 0.03033269,
+      "latest_date": "2026-12-10",
+      "latest_price": 377.07998657,
+      "current_return": 0.02397824,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -862,9 +869,9 @@
       "last_seen_at": "2026-12-01T19:09:44+08:00",
       "latest_score": 85.4,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 211.94000244,
-      "current_return": -0.0049298,
+      "latest_date": "2026-12-10",
+      "latest_price": 201.6000061,
+      "current_return": -0.05347666,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -944,9 +951,9 @@
       "last_seen_at": "2026-11-28T12:07:59+08:00",
       "latest_score": 88.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 55.36999893,
-      "current_return": -0.06611572,
+      "latest_date": "2026-12-10",
+      "latest_price": 53.41999817,
+      "current_return": -0.09900492,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -985,9 +992,9 @@
       "last_seen_at": "2026-11-24T14:20:50+08:00",
       "latest_score": 86.5,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 77.31999969,
-      "current_return": -0.01087374,
+      "latest_date": "2026-12-10",
+      "latest_price": 73.26000214,
+      "current_return": -0.06281179,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1028,9 +1035,9 @@
       "last_seen_at": "2026-11-13T00:10:17+08:00",
       "latest_score": 88.4,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 346.11999512,
-      "current_return": 0.00983222,
+      "latest_date": "2026-12-10",
+      "latest_price": 335.0,
+      "current_return": -0.02261123,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1071,9 +1078,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 95.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 663.88000488,
-      "current_return": 0.0058788,
+      "latest_date": "2026-12-10",
+      "latest_price": 634.52001953,
+      "current_return": -0.03860603,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1120,9 +1127,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 92.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 173.66000366,
-      "current_return": -0.16805594,
+      "latest_date": "2026-12-10",
+      "latest_price": 170.0,
+      "current_return": -0.18558973,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1169,9 +1176,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 92.8,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 113.80000305,
-      "current_return": 0.0602814,
+      "latest_date": "2026-12-10",
+      "latest_price": 109.23000336,
+      "current_return": 0.01770244,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1218,9 +1225,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 92.3,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 32.65999985,
-      "current_return": 0.15815602,
+      "latest_date": "2026-12-10",
+      "latest_price": 31.82999992,
+      "current_return": 0.1287234,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1267,9 +1274,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 90.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 325.98001099,
-      "current_return": -0.22691265,
+      "latest_date": "2026-12-10",
+      "latest_price": 296.8999939,
+      "current_return": -0.29587821,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1316,9 +1323,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 89.3,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 412.79000854,
-      "current_return": 0.0304551,
+      "latest_date": "2026-12-10",
+      "latest_price": 402.44000244,
+      "current_return": 0.00461819,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1365,9 +1372,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 89.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 111.90000153,
-      "current_return": 0.0041278,
+      "latest_date": "2026-12-10",
+      "latest_price": 110.26999664,
+      "current_return": -0.01049895,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1414,9 +1421,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 88.2,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 161.08000183,
-      "current_return": -0.16672701,
+      "latest_date": "2026-12-10",
+      "latest_price": 160.49000549,
+      "current_return": -0.16977908,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1463,9 +1470,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 87.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 63.25999832,
-      "current_return": 0.00380829,
+      "latest_date": "2026-12-10",
+      "latest_price": 62.20999908,
+      "current_return": -0.01285308,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1512,9 +1519,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 87.5,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 55.36999893,
-      "current_return": -0.08690635,
+      "latest_date": "2026-12-10",
+      "latest_price": 53.41999817,
+      "current_return": -0.11906335,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1561,9 +1568,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 87.2,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 379.42001343,
-      "current_return": 0.02319188,
+      "latest_date": "2026-12-10",
+      "latest_price": 377.07998657,
+      "current_return": 0.01688147,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1610,9 +1617,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 86.8,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 83.08000183,
-      "current_return": -0.03079793,
+      "latest_date": "2026-12-10",
+      "latest_price": 81.73000336,
+      "current_return": -0.04654686,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1659,9 +1666,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 86.2,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 286.67999268,
-      "current_return": 0.02407656,
+      "latest_date": "2026-12-10",
+      "latest_price": 277.92001343,
+      "current_return": -0.00721578,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1708,9 +1715,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 86.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 283.58999634,
-      "current_return": 0.09799441,
+      "latest_date": "2026-12-10",
+      "latest_price": 278.38000488,
+      "current_return": 0.07782254,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1757,9 +1764,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 85.4,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 283.75,
-      "current_return": 0.05797912,
+      "latest_date": "2026-12-10",
+      "latest_price": 278.6499939,
+      "current_return": 0.03896344,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1806,9 +1813,9 @@
       "last_seen_at": "2026-10-29T22:35:48+08:00",
       "latest_score": 88.4,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 437.8500061,
-      "current_return": -0.24305026,
+      "latest_date": "2026-12-10",
+      "latest_price": 407.45001221,
+      "current_return": -0.2956054,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1855,9 +1862,9 @@
       "last_seen_at": "2026-10-29T22:35:48+08:00",
       "latest_score": 88.2,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 278.58999634,
-      "current_return": -0.13451801,
+      "latest_date": "2026-12-10",
+      "latest_price": 268.33999634,
+      "current_return": -0.16636119,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1904,9 +1911,9 @@
       "last_seen_at": "2026-10-28T22:15:38+08:00",
       "latest_score": 99.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 77.31999969,
-      "current_return": -0.01137962,
+      "latest_date": "2026-12-10",
+      "latest_price": 73.26000214,
+      "current_return": -0.06329111,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1953,9 +1960,9 @@
       "last_seen_at": "2026-10-29T22:35:48+08:00",
       "latest_score": 88.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 345.51000977,
-      "current_return": -0.18770422,
+      "latest_date": "2026-12-10",
+      "latest_price": 327.89001465,
+      "current_return": -0.22912892,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2002,9 +2009,9 @@
       "last_seen_at": "2026-10-28T22:15:38+08:00",
       "latest_score": 87.3,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 195.0,
-      "current_return": 0.04278075,
+      "latest_date": "2026-12-10",
+      "latest_price": 188.07000732,
+      "current_return": 0.00572196,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2051,9 +2058,9 @@
       "last_seen_at": "2026-10-30T22:27:25+08:00",
       "latest_score": 90.6,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 170.55999756,
-      "current_return": -0.04720408,
+      "latest_date": "2026-12-10",
+      "latest_price": 161.80000305,
+      "current_return": -0.09613986,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2147,9 +2154,9 @@
       "last_seen_at": "2026-10-23T20:47:50+08:00",
       "latest_score": 88.1,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 184.83000183,
-      "current_return": -0.32319015,
+      "latest_date": "2026-12-10",
+      "latest_price": 174.41000366,
+      "current_return": -0.36134606,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2196,9 +2203,9 @@
       "last_seen_at": "2026-10-22T21:08:55+08:00",
       "latest_score": 92.5,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 55.36999893,
-      "current_return": -0.06295483,
+      "latest_date": "2026-12-10",
+      "latest_price": 53.41999817,
+      "current_return": -0.09595535,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2245,9 +2252,9 @@
       "last_seen_at": "2026-10-22T21:08:55+08:00",
       "latest_score": 88.1,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 192.72999573,
-      "current_return": 0.12464256,
+      "latest_date": "2026-12-10",
+      "latest_price": 184.46000671,
+      "current_return": 0.07638447,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2294,9 +2301,9 @@
       "last_seen_at": "2026-10-17T08:46:37+08:00",
       "latest_score": 89.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 161.08000183,
-      "current_return": -0.14844575,
+      "latest_date": "2026-12-10",
+      "latest_price": 160.49000549,
+      "current_return": -0.15156478,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2343,9 +2350,9 @@
       "last_seen_at": "2026-10-17T08:46:37+08:00",
       "latest_score": 85.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 233.88999939,
-      "current_return": 0.09136298,
+      "latest_date": "2026-12-10",
+      "latest_price": 233.13000488,
+      "current_return": 0.08781674,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2392,9 +2399,9 @@
       "last_seen_at": "2026-10-16T20:40:13+08:00",
       "latest_score": 88.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 170.55999756,
-      "current_return": -0.02241074,
+      "latest_date": "2026-12-10",
+      "latest_price": 161.80000305,
+      "current_return": -0.07261992,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2441,9 +2448,9 @@
       "last_seen_at": "2026-10-16T20:40:13+08:00",
       "latest_score": 87.6,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 112.41999817,
-      "current_return": 0.04879185,
+      "latest_date": "2026-12-10",
+      "latest_price": 107.23999786,
+      "current_return": 0.00046644,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2490,9 +2497,9 @@
       "last_seen_at": "2026-10-16T20:40:13+08:00",
       "latest_score": 85.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 120.19999695,
-      "current_return": 0.22142056,
+      "latest_date": "2026-12-10",
+      "latest_price": 117.33000183,
+      "current_return": 0.1922569,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2539,9 +2546,9 @@
       "last_seen_at": "2026-10-15T20:49:26+08:00",
       "latest_score": 90.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 621.80999756,
-      "current_return": 0.19068226,
+      "latest_date": "2026-12-10",
+      "latest_price": 618.34997559,
+      "current_return": 0.18405679,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2588,9 +2595,9 @@
       "last_seen_at": "2026-10-15T20:49:26+08:00",
       "latest_score": 87.3,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 100.91999817,
-      "current_return": 0.13265991,
+      "latest_date": "2026-12-10",
+      "latest_price": 99.23000336,
+      "current_return": 0.11369252,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2637,9 +2644,9 @@
       "last_seen_at": "2026-10-15T20:49:26+08:00",
       "latest_score": 86.3,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 145.83999634,
-      "current_return": 0.19776607,
+      "latest_date": "2026-12-10",
+      "latest_price": 144.58999634,
+      "current_return": 0.18749997,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2686,9 +2693,9 @@
       "last_seen_at": "2026-10-15T20:49:26+08:00",
       "latest_score": 86.2,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 676.70001221,
-      "current_return": 0.12177576,
+      "latest_date": "2026-12-10",
+      "latest_price": 663.34002686,
+      "current_return": 0.09962872,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2735,9 +2742,9 @@
       "last_seen_at": "2026-10-14T21:02:13+08:00",
       "latest_score": 92.8,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 293.04998779,
-      "current_return": 0.04593471,
+      "latest_date": "2026-12-10",
+      "latest_price": 284.57998657,
+      "current_return": 0.01570414,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2784,9 +2791,9 @@
       "last_seen_at": "2026-10-15T20:49:26+08:00",
       "latest_score": 85.0,
       "latest_stage": "probe",
-      "latest_date": "2026-12-09",
-      "latest_price": 278.58999634,
-      "current_return": -0.20371007,
+      "latest_date": "2026-12-10",
+      "latest_price": 268.33999634,
+      "current_return": -0.2330075,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2833,9 +2840,9 @@
       "last_seen_at": "2026-10-14T21:02:13+08:00",
       "latest_score": 87.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 282.54000854,
-      "current_return": -0.20098411,
+      "latest_date": "2026-12-10",
+      "latest_price": 271.98001099,
+      "current_return": -0.23084751,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2882,9 +2889,9 @@
       "last_seen_at": "2026-10-10T09:59:01+08:00",
       "latest_score": 89.5,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 371.97000122,
-      "current_return": 0.13905561,
+      "latest_date": "2026-12-10",
+      "latest_price": 365.64001465,
+      "current_return": 0.11967177,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2929,9 +2936,9 @@
       "last_seen_at": "2026-10-10T09:59:01+08:00",
       "latest_score": 88.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 134.66999817,
-      "current_return": 0.05847676,
+      "latest_date": "2026-12-10",
+      "latest_price": 134.83000183,
+      "current_return": 0.05973435,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2976,9 +2983,9 @@
       "last_seen_at": "2026-10-13T00:58:08+08:00",
       "latest_score": 86.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 372.11999512,
-      "current_return": 0.08243643,
+      "latest_date": "2026-12-10",
+      "latest_price": 366.33999634,
+      "current_return": 0.06562335,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3025,9 +3032,9 @@
       "last_seen_at": "2026-10-13T00:58:08+08:00",
       "latest_score": 88.1,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 312.69000244,
-      "current_return": -0.05651439,
+      "latest_date": "2026-12-10",
+      "latest_price": 303.17999268,
+      "current_return": -0.08520912,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3074,9 +3081,9 @@
       "last_seen_at": "2026-10-15T20:49:26+08:00",
       "latest_score": 87.4,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 285.69000244,
-      "current_return": 0.06943925,
+      "latest_date": "2026-12-10",
+      "latest_price": 275.95999146,
+      "current_return": 0.03301636,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3123,9 +3130,9 @@
       "last_seen_at": "2026-10-14T21:02:13+08:00",
       "latest_score": 96.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 195.0,
-      "current_return": -0.09453938,
+      "latest_date": "2026-12-10",
+      "latest_price": 188.07000732,
+      "current_return": -0.12671802,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3172,9 +3179,9 @@
       "last_seen_at": "2026-10-06T00:19:29+08:00",
       "latest_score": 85.6,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 412.79000854,
-      "current_return": 0.11310658,
+      "latest_date": "2026-12-10",
+      "latest_price": 402.44000244,
+      "current_return": 0.08519733,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3219,9 +3226,9 @@
       "last_seen_at": "2026-10-06T00:19:29+08:00",
       "latest_score": 85.2,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 257.54998779,
-      "current_return": 0.02389277,
+      "latest_date": "2026-12-10",
+      "latest_price": 249.88999939,
+      "current_return": -0.0065596,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3266,9 +3273,9 @@
       "last_seen_at": "2026-10-08T22:48:18+08:00",
       "latest_score": 89.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 265.14001465,
-      "current_return": 0.18149822,
+      "latest_date": "2026-12-10",
+      "latest_price": 260.52999878,
+      "current_return": 0.16095539,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3315,9 +3322,9 @@
       "last_seen_at": "2026-10-03T09:23:53+08:00",
       "latest_score": 89.4,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 267.45999146,
-      "current_return": 0.16241467,
+      "latest_date": "2026-12-10",
+      "latest_price": 267.82998657,
+      "current_return": 0.16402272,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3364,9 +3371,9 @@
       "last_seen_at": "2026-10-08T22:48:18+08:00",
       "latest_score": 89.5,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 739.08001709,
-      "current_return": -0.32651107,
+      "latest_date": "2026-12-10",
+      "latest_price": 709.77001953,
+      "current_return": -0.35321989,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3413,9 +3420,9 @@
       "last_seen_at": "2026-10-03T09:23:53+08:00",
       "latest_score": 87.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 330.45999146,
-      "current_return": 0.19037496,
+      "latest_date": "2026-12-10",
+      "latest_price": 315.57998657,
+      "current_return": 0.13677456,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3511,9 +3518,9 @@
       "last_seen_at": "2026-09-26T08:52:01+08:00",
       "latest_score": 89.8,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 111.90000153,
-      "current_return": 0.01404623,
+      "latest_date": "2026-12-10",
+      "latest_price": 110.26999664,
+      "current_return": -0.000725,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3558,9 +3565,9 @@
       "last_seen_at": "2026-09-26T08:52:01+08:00",
       "latest_score": 85.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 113.27999878,
-      "current_return": -0.07056122,
+      "latest_date": "2026-12-10",
+      "latest_price": 109.08000183,
+      "current_return": -0.10502132,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3605,9 +3612,9 @@
       "last_seen_at": "2026-09-25T20:55:55+08:00",
       "latest_score": 89.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 161.46000671,
-      "current_return": 0.04444018,
+      "latest_date": "2026-12-10",
+      "latest_price": 152.83999634,
+      "current_return": -0.01132029,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3654,9 +3661,9 @@
       "last_seen_at": "2026-09-25T20:55:55+08:00",
       "latest_score": 87.5,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 236.94000244,
-      "current_return": -0.03858794,
+      "latest_date": "2026-12-10",
+      "latest_price": 224.41999817,
+      "current_return": -0.08938934,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3703,9 +3710,9 @@
       "last_seen_at": "2026-09-25T20:55:55+08:00",
       "latest_score": 87.4,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 192.72999573,
-      "current_return": 0.13170872,
+      "latest_date": "2026-12-10",
+      "latest_price": 184.46000671,
+      "current_return": 0.08314743,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3752,9 +3759,9 @@
       "last_seen_at": "2026-09-25T20:55:55+08:00",
       "latest_score": 85.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 233.88999939,
-      "current_return": 0.09452946,
+      "latest_date": "2026-12-10",
+      "latest_price": 233.13000488,
+      "current_return": 0.09097293,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3850,9 +3857,9 @@
       "last_seen_at": "2026-09-24T20:53:09+08:00",
       "latest_score": 85.5,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 739.08001709,
-      "current_return": -0.32575535,
+      "latest_date": "2026-12-10",
+      "latest_price": 709.77001953,
+      "current_return": -0.35249414,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3899,9 +3906,9 @@
       "last_seen_at": "2026-09-24T20:53:09+08:00",
       "latest_score": 90.5,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 113.80000305,
-      "current_return": -0.03074693,
+      "latest_date": "2026-12-10",
+      "latest_price": 107.94000244,
+      "current_return": -0.0806575,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3948,9 +3955,9 @@
       "last_seen_at": "2026-09-23T20:54:01+08:00",
       "latest_score": 88.8,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 191.72000122,
-      "current_return": -0.3657536,
+      "latest_date": "2026-12-10",
+      "latest_price": 177.86999512,
+      "current_return": -0.41157207,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3997,9 +4004,9 @@
       "last_seen_at": "2026-09-24T20:53:09+08:00",
       "latest_score": 88.1,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 345.51000977,
-      "current_return": -0.09788509,
+      "latest_date": "2026-12-10",
+      "latest_price": 327.89001465,
+      "current_return": -0.1438903,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4095,9 +4102,9 @@
       "last_seen_at": "2026-09-24T20:53:09+08:00",
       "latest_score": 93.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 316.36999512,
-      "current_return": -0.11532117,
+      "latest_date": "2026-12-10",
+      "latest_price": 322.66000366,
+      "current_return": -0.09773216,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4144,9 +4151,9 @@
       "last_seen_at": "2026-09-22T20:47:24+08:00",
       "latest_score": 90.4,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 132.82000732,
-      "current_return": -0.40243844,
+      "latest_date": "2026-12-10",
+      "latest_price": 125.56999969,
+      "current_return": -0.43505646,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4193,9 +4200,9 @@
       "last_seen_at": "2026-09-23T20:54:01+08:00",
       "latest_score": 87.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 325.98001099,
-      "current_return": -0.26675212,
+      "latest_date": "2026-12-10",
+      "latest_price": 296.8999939,
+      "current_return": -0.33216368,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4242,9 +4249,9 @@
       "last_seen_at": "2026-09-22T20:47:24+08:00",
       "latest_score": 88.8,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 46.43999863,
-      "current_return": -0.19556559,
+      "latest_date": "2026-12-10",
+      "latest_price": 45.31999969,
+      "current_return": -0.21496623,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4291,9 +4298,9 @@
       "last_seen_at": "2026-09-22T20:47:24+08:00",
       "latest_score": 88.2,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 55.36999893,
-      "current_return": -0.0780886,
+      "latest_date": "2026-12-10",
+      "latest_price": 53.41999817,
+      "current_return": -0.11055614,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4340,9 +4347,9 @@
       "last_seen_at": "2026-09-22T20:47:24+08:00",
       "latest_score": 86.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 282.54000854,
-      "current_return": -0.19168047,
+      "latest_date": "2026-12-10",
+      "latest_price": 271.98001099,
+      "current_return": -0.2218916,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4389,9 +4396,9 @@
       "last_seen_at": "2026-09-22T20:47:24+08:00",
       "latest_score": 85.6,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 285.69000244,
-      "current_return": 0.06038899,
+      "latest_date": "2026-12-10",
+      "latest_price": 275.95999146,
+      "current_return": 0.02427434,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4438,9 +4445,9 @@
       "last_seen_at": "2026-09-24T20:53:09+08:00",
       "latest_score": 92.5,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 57.88999939,
-      "current_return": -0.14020497,
+      "latest_date": "2026-12-10",
+      "latest_price": 55.72999954,
+      "current_return": -0.17228576,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4487,9 +4494,9 @@
       "last_seen_at": "2026-09-23T20:54:01+08:00",
       "latest_score": 92.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 278.58999634,
-      "current_return": -0.20783099,
+      "latest_date": "2026-12-10",
+      "latest_price": 268.33999634,
+      "current_return": -0.23697681,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4536,9 +4543,9 @@
       "last_seen_at": "2026-09-24T20:53:09+08:00",
       "latest_score": 89.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 481.92001343,
-      "current_return": 0.23114657,
+      "latest_date": "2026-12-10",
+      "latest_price": 471.67001343,
+      "current_return": 0.2049612,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4585,9 +4592,9 @@
       "last_seen_at": "2026-09-26T08:52:01+08:00",
       "latest_score": 86.6,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 667.04998779,
-      "current_return": -0.11364317,
+      "latest_date": "2026-12-10",
+      "latest_price": 631.22998047,
+      "current_return": -0.16123977,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4634,9 +4641,9 @@
       "last_seen_at": "2026-09-21T22:30:31+08:00",
       "latest_score": 85.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 286.67999268,
-      "current_return": 0.03490846,
+      "latest_date": "2026-12-10",
+      "latest_price": 277.92001343,
+      "current_return": 0.00328513,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4681,9 +4688,9 @@
       "last_seen_at": "2026-09-19T08:34:26+08:00",
       "latest_score": 86.8,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 437.8500061,
-      "current_return": -0.19673814,
+      "latest_date": "2026-12-10",
+      "latest_price": 407.45001221,
+      "current_return": -0.25250874,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4728,9 +4735,9 @@
       "last_seen_at": "2026-09-19T08:34:26+08:00",
       "latest_score": 85.4,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 257.54998779,
-      "current_return": 0.02531943,
+      "latest_date": "2026-12-10",
+      "latest_price": 249.88999939,
+      "current_return": -0.00517537,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4775,9 +4782,9 @@
       "last_seen_at": "2026-09-22T20:47:24+08:00",
       "latest_score": 85.1,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 57.54999924,
-      "current_return": -0.4710478,
+      "latest_date": "2026-12-10",
+      "latest_price": 53.27999878,
+      "current_return": -0.51029413,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4824,9 +4831,9 @@
       "last_seen_at": "2026-09-18T20:22:35+08:00",
       "latest_score": 87.3,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 170.55999756,
-      "current_return": -0.05804386,
+      "latest_date": "2026-12-10",
+      "latest_price": 161.80000305,
+      "current_return": -0.10642291,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4873,9 +4880,9 @@
       "last_seen_at": "2026-09-18T20:22:35+08:00",
       "latest_score": 86.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 161.08000183,
-      "current_return": -0.16909109,
+      "latest_date": "2026-12-10",
+      "latest_price": 160.49000549,
+      "current_return": -0.1721345,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4971,9 +4978,9 @@
       "last_seen_at": "2026-10-01T22:42:23+08:00",
       "latest_score": 93.5,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 187.47000122,
-      "current_return": -0.03569775,
+      "latest_date": "2026-12-10",
+      "latest_price": 181.91000366,
+      "current_return": -0.06429709,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5020,9 +5027,9 @@
       "last_seen_at": "2026-09-12T08:33:11+08:00",
       "latest_score": 85.4,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 354.01000977,
-      "current_return": -0.30123167,
+      "latest_date": "2026-12-10",
+      "latest_price": 329.98999023,
+      "current_return": -0.34864397,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5073,9 +5080,9 @@
       "last_seen_at": "2026-09-10T20:24:43+08:00",
       "latest_score": 89.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 437.8500061,
-      "current_return": -0.15975819,
+      "latest_date": "2026-12-10",
+      "latest_price": 407.45001221,
+      "current_return": -0.21809631,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5126,9 +5133,9 @@
       "last_seen_at": "2026-09-10T08:30:31+08:00",
       "latest_score": 89.8,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 47.15000153,
-      "current_return": -0.1584865,
+      "latest_date": "2026-12-10",
+      "latest_price": 43.75999832,
+      "current_return": -0.21898986,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5179,9 +5186,9 @@
       "last_seen_at": "2026-09-10T08:30:31+08:00",
       "latest_score": 87.6,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 134.66999817,
-      "current_return": 0.053179,
+      "latest_date": "2026-12-10",
+      "latest_price": 134.83000183,
+      "current_return": 0.0544303,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5232,9 +5239,9 @@
       "last_seen_at": "2026-09-09T20:29:30+08:00",
       "latest_score": 92.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 161.46000671,
-      "current_return": 0.05653715,
+      "latest_date": "2026-12-10",
+      "latest_price": 152.83999634,
+      "current_return": 0.00013085,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5287,9 +5294,9 @@
       "last_seen_at": "2026-09-09T20:29:30+08:00",
       "latest_score": 90.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 82.13999939,
-      "current_return": 0.02457278,
+      "latest_date": "2026-12-10",
+      "latest_price": 80.16000366,
+      "current_return": -0.00012469,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5342,9 +5349,9 @@
       "last_seen_at": "2026-09-09T20:29:30+08:00",
       "latest_score": 88.5,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 11.52000046,
-      "current_return": -0.21203827,
+      "latest_date": "2026-12-10",
+      "latest_price": 11.40999985,
+      "current_return": -0.21956225,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5390,9 +5397,9 @@
       "last_seen_at": "2026-09-05T08:19:30+08:00",
       "latest_score": 94.5,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 379.42001343,
-      "current_return": 0.03703505,
+      "latest_date": "2026-12-10",
+      "latest_price": 377.07998657,
+      "current_return": 0.03063926,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5436,9 +5443,9 @@
       "last_seen_at": "2026-09-10T08:30:31+08:00",
       "latest_score": 87.5,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 67.25,
-      "current_return": 0.00688726,
+      "latest_date": "2026-12-10",
+      "latest_price": 65.66999817,
+      "current_return": -0.016769,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5484,9 +5491,9 @@
       "last_seen_at": "2026-09-05T08:19:30+08:00",
       "latest_score": 91.3,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 233.16999817,
-      "current_return": -0.10487927,
+      "latest_date": "2026-12-10",
+      "latest_price": 222.00999451,
+      "current_return": -0.14772162,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5530,9 +5537,9 @@
       "last_seen_at": "2026-09-09T20:29:30+08:00",
       "latest_score": 89.3,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 372.11999512,
-      "current_return": 0.0685427,
+      "latest_date": "2026-12-10",
+      "latest_price": 366.33999634,
+      "current_return": 0.05194543,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5578,9 +5585,9 @@
       "last_seen_at": "2026-09-05T08:19:30+08:00",
       "latest_score": 87.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 185.52999878,
-      "current_return": 0.06187041,
+      "latest_date": "2026-12-10",
+      "latest_price": 180.66000366,
+      "current_return": 0.03399727,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5624,9 +5631,9 @@
       "last_seen_at": "2026-09-05T08:19:30+08:00",
       "latest_score": 87.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 84.91000366,
-      "current_return": 0.01011187,
+      "latest_date": "2026-12-10",
+      "latest_price": 82.43000031,
+      "current_return": -0.01939091,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5670,9 +5677,9 @@
       "last_seen_at": "2026-09-05T08:19:30+08:00",
       "latest_score": 86.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 137.0,
-      "current_return": -0.00051069,
+      "latest_date": "2026-12-10",
+      "latest_price": 135.72999573,
+      "current_return": -0.00977606,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5716,9 +5723,9 @@
       "last_seen_at": "2026-09-05T08:19:30+08:00",
       "latest_score": 89.6,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 442.48001099,
-      "current_return": -0.0384005,
+      "latest_date": "2026-12-10",
+      "latest_price": 418.48001099,
+      "current_return": -0.0905574,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5762,9 +5769,9 @@
       "last_seen_at": "2026-09-04T20:14:32+08:00",
       "latest_score": 87.4,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 77.51999664,
-      "current_return": -0.05990787,
+      "latest_date": "2026-12-10",
+      "latest_price": 73.69999695,
+      "current_return": -0.10623336,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5808,9 +5815,9 @@
       "last_seen_at": "2026-09-04T20:14:32+08:00",
       "latest_score": 85.8,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 48.86000061,
-      "current_return": -0.10183822,
+      "latest_date": "2026-12-10",
+      "latest_price": 47.04999924,
+      "current_return": -0.13511031,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5854,9 +5861,9 @@
       "last_seen_at": "2026-09-10T08:30:31+08:00",
       "latest_score": 88.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 88.12000275,
-      "current_return": -0.28276084,
+      "latest_date": "2026-12-10",
+      "latest_price": 90.20999908,
+      "current_return": -0.26574964,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -5944,9 +5951,9 @@
       "last_seen_at": "2026-09-03T20:13:35+08:00",
       "latest_score": 89.3,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 150.11000061,
-      "current_return": 0.01186384,
+      "latest_date": "2026-12-10",
+      "latest_price": 147.92999268,
+      "current_return": -0.00283119,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -6036,9 +6043,9 @@
       "last_seen_at": "2026-08-29T11:51:35+08:00",
       "latest_score": 89.4,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 352.26998901,
-      "current_return": 0.10187673,
+      "latest_date": "2026-12-10",
+      "latest_price": 341.42999268,
+      "current_return": 0.06796995,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -6082,9 +6089,9 @@
       "last_seen_at": "2026-09-05T08:19:30+08:00",
       "latest_score": 90.1,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 233.88999939,
-      "current_return": 0.08468209,
+      "latest_date": "2026-12-10",
+      "latest_price": 233.13000488,
+      "current_return": 0.08115756,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -6128,9 +6135,9 @@
       "last_seen_at": "2026-09-03T20:13:35+08:00",
       "latest_score": 88.8,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 132.82000732,
-      "current_return": -0.417405,
+      "latest_date": "2026-12-10",
+      "latest_price": 125.56999969,
+      "current_return": -0.44920607,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -6312,9 +6319,9 @@
       "last_seen_at": "2026-08-29T03:32:35+08:00",
       "latest_score": 85.3,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 182.25,
-      "current_return": -0.09111311,
+      "latest_date": "2026-12-10",
+      "latest_price": 180.5,
+      "current_return": -0.09984041,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -6496,9 +6503,9 @@
       "last_seen_at": "2026-08-28T02:23:16+08:00",
       "latest_score": 91.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 207.61999512,
-      "current_return": 0.01446299,
+      "latest_date": "2026-12-10",
+      "latest_price": 195.63000488,
+      "current_return": -0.04412193,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -6588,9 +6595,9 @@
       "last_seen_at": "2026-08-28T02:23:16+08:00",
       "latest_score": 86.6,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 236.94000244,
-      "current_return": -0.01997765,
+      "latest_date": "2026-12-10",
+      "latest_price": 224.41999817,
+      "current_return": -0.07176243,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -6680,9 +6687,9 @@
       "last_seen_at": "2026-08-29T11:51:35+08:00",
       "latest_score": 86.3,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 383.82000732,
-      "current_return": 0.24580482,
+      "latest_date": "2026-12-10",
+      "latest_price": 373.57998657,
+      "current_return": 0.21256771,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -6726,9 +6733,9 @@
       "last_seen_at": "2026-08-26T06:58:04+08:00",
       "latest_score": 87.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 278.58999634,
-      "current_return": -0.19153198,
+      "latest_date": "2026-12-10",
+      "latest_price": 268.33999634,
+      "current_return": -0.22127747,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -6772,9 +6779,9 @@
       "last_seen_at": "2026-08-28T02:23:16+08:00",
       "latest_score": 86.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 372.11999512,
-      "current_return": 0.07602,
+      "latest_date": "2026-12-10",
+      "latest_price": 366.33999634,
+      "current_return": 0.05930659,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -6818,9 +6825,9 @@
       "last_seen_at": "2026-08-26T06:58:04+08:00",
       "latest_score": 86.2,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 176.52999878,
-      "current_return": 0.20416097,
+      "latest_date": "2026-12-10",
+      "latest_price": 173.72999573,
+      "current_return": 0.18506136,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -6864,9 +6871,9 @@
       "last_seen_at": "2026-08-26T06:58:04+08:00",
       "latest_score": 89.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 663.88000488,
-      "current_return": 0.02534481,
+      "latest_date": "2026-12-10",
+      "latest_price": 634.52001953,
+      "current_return": -0.0200009,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -6910,9 +6917,9 @@
       "last_seen_at": "2026-08-26T06:58:04+08:00",
       "latest_score": 87.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 77.31999969,
-      "current_return": -0.50754729,
+      "latest_date": "2026-12-10",
+      "latest_price": 73.26000214,
+      "current_return": -0.5334055,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -6956,9 +6963,9 @@
       "last_seen_at": "2026-08-26T06:58:04+08:00",
       "latest_score": 89.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 309.01998901,
-      "current_return": 0.01284821,
+      "latest_date": "2026-12-10",
+      "latest_price": 297.82998657,
+      "current_return": -0.0238283,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7002,9 +7009,9 @@
       "last_seen_at": "2026-08-26T06:58:04+08:00",
       "latest_score": 88.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 77.51999664,
-      "current_return": -0.05647521,
+      "latest_date": "2026-12-10",
+      "latest_price": 73.69999695,
+      "current_return": -0.10296985,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7048,9 +7055,9 @@
       "last_seen_at": "2026-09-10T20:24:43+08:00",
       "latest_score": 91.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 117.16000366,
-      "current_return": -0.09598763,
+      "latest_date": "2026-12-10",
+      "latest_price": 115.56999969,
+      "current_return": -0.10825618,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7096,9 +7103,9 @@
       "last_seen_at": "2026-08-26T16:11:05+08:00",
       "latest_score": 85.2,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 346.11999512,
-      "current_return": -0.00645866,
+      "latest_date": "2026-12-10",
+      "latest_price": 335.0,
+      "current_return": -0.03837874,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7142,9 +7149,9 @@
       "last_seen_at": "2026-09-09T20:29:30+08:00",
       "latest_score": 89.7,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 136.11999512,
-      "current_return": 0.0091185,
+      "latest_date": "2026-12-10",
+      "latest_price": 135.19999695,
+      "current_return": 0.00229815,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7190,9 +7197,9 @@
       "last_seen_at": "2026-08-22T06:53:36+08:00",
       "latest_score": 85.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 106.58000183,
-      "current_return": 0.01883187,
+      "latest_date": "2026-12-10",
+      "latest_price": 101.41999817,
+      "current_return": -0.03049423,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7236,9 +7243,9 @@
       "last_seen_at": "2026-08-21T06:56:47+08:00",
       "latest_score": 95.5,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 53.88999939,
-      "current_return": -0.2200029,
+      "latest_date": "2026-12-10",
+      "latest_price": 51.36000061,
+      "current_return": -0.25662179,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7282,9 +7289,9 @@
       "last_seen_at": "2026-08-21T06:56:47+08:00",
       "latest_score": 92.8,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 309.80999756,
-      "current_return": 0.08469294,
+      "latest_date": "2026-12-10",
+      "latest_price": 300.0,
+      "current_return": 0.05034661,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7328,9 +7335,9 @@
       "last_seen_at": "2026-08-21T06:56:47+08:00",
       "latest_score": 91.6,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 352.26998901,
-      "current_return": 0.11185806,
+      "latest_date": "2026-12-10",
+      "latest_price": 341.42999268,
+      "current_return": 0.07764414,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7374,9 +7381,9 @@
       "last_seen_at": "2026-08-22T06:53:36+08:00",
       "latest_score": 88.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 352.70999146,
-      "current_return": -0.14771411,
+      "latest_date": "2026-12-10",
+      "latest_price": 338.14001465,
+      "current_return": -0.1829209,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7420,9 +7427,9 @@
       "last_seen_at": "2026-08-21T06:56:47+08:00",
       "latest_score": 87.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 83.08000183,
-      "current_return": -0.02212804,
+      "latest_date": "2026-12-10",
+      "latest_price": 81.73000336,
+      "current_return": -0.03801785,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7506,9 +7513,9 @@
       "last_seen_at": "2026-08-19T06:51:53+08:00",
       "latest_score": 89.2,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 412.79000854,
-      "current_return": 0.11531709,
+      "latest_date": "2026-12-10",
+      "latest_price": 402.44000244,
+      "current_return": 0.08735242,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7552,9 +7559,9 @@
       "last_seen_at": "2026-08-19T06:51:53+08:00",
       "latest_score": 89.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 371.97000122,
-      "current_return": 0.13679289,
+      "latest_date": "2026-12-10",
+      "latest_price": 365.64001465,
+      "current_return": 0.11744756,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7598,9 +7605,9 @@
       "last_seen_at": "2026-08-22T06:53:36+08:00",
       "latest_score": 94.6,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 78.55999756,
-      "current_return": 0.19573817,
+      "latest_date": "2026-12-10",
+      "latest_price": 77.31999969,
+      "current_return": 0.17686453,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7644,9 +7651,9 @@
       "last_seen_at": "2026-08-22T06:53:36+08:00",
       "latest_score": 88.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 187.47000122,
-      "current_return": -0.01533693,
+      "latest_date": "2026-12-10",
+      "latest_price": 181.91000366,
+      "current_return": -0.04454014,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7690,9 +7697,9 @@
       "last_seen_at": "2026-08-19T06:51:53+08:00",
       "latest_score": 85.4,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 235.83000183,
-      "current_return": 0.00799283,
+      "latest_date": "2026-12-10",
+      "latest_price": 227.16000366,
+      "current_return": -0.02906478,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7782,9 +7789,9 @@
       "last_seen_at": "2026-08-18T06:52:02+08:00",
       "latest_score": 88.5,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-10",
-      "latest_price": 3793.69995117,
-      "current_return": -0.15165812,
+      "latest_date": "2026-12-11",
+      "latest_price": 3680.19995117,
+      "current_return": -0.17703884,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7874,9 +7881,9 @@
       "last_seen_at": "2026-08-15T06:50:48+08:00",
       "latest_score": 88.8,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 264.25,
-      "current_return": -0.40321597,
+      "latest_date": "2026-12-10",
+      "latest_price": 233.57000732,
+      "current_return": -0.47250388,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7966,9 +7973,9 @@
       "last_seen_at": "2026-08-19T06:51:53+08:00",
       "latest_score": 85.2,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 48.72000122,
-      "current_return": -0.24826414,
+      "latest_date": "2026-12-10",
+      "latest_price": 46.72000122,
+      "current_return": -0.27912357,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -8012,9 +8019,9 @@
       "last_seen_at": "2026-08-19T06:51:53+08:00",
       "latest_score": 87.3,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 182.25,
-      "current_return": -0.09647514,
+      "latest_date": "2026-12-10",
+      "latest_price": 180.5,
+      "current_return": -0.10515096,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -8058,9 +8065,9 @@
       "last_seen_at": "2026-08-13T07:12:21+08:00",
       "latest_score": 88.8,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 132.82000732,
-      "current_return": -0.38947365,
+      "latest_date": "2026-12-10",
+      "latest_price": 125.56999969,
+      "current_return": -0.42279936,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -8104,9 +8111,9 @@
       "last_seen_at": "2026-08-12T07:14:10+08:00",
       "latest_score": 86.0,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 278.58999634,
-      "current_return": -0.21709196,
+      "latest_date": "2026-12-10",
+      "latest_price": 268.33999634,
+      "current_return": -0.24589704,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -8150,9 +8157,9 @@
       "last_seen_at": "2026-08-12T07:14:10+08:00",
       "latest_score": 85.9,
       "latest_stage": "trigger",
-      "latest_date": "2026-12-09",
-      "latest_price": 112.55000305,
-      "current_return": -0.16765269,
+      "latest_date": "2026-12-10",
+      "latest_price": 108.98999786,
+      "current_return": -0.1939802,
       "outcomes": {
         "d5": {
           "sessions": 5,
