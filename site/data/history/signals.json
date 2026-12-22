@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T11:33:42+08:00",
+  "updated_at": "2026-12-22T23:14:15+08:00",
   "signals": [
     {
       "id": "US:NVDA:2026-08-11T125800p0800",
@@ -7704,7 +7704,7 @@
       "combined_context_score": 45.0,
       "context_guidance": "环境偏弱·等待强确认",
       "context_guidance_en": "Weak context · Wait for stronger confirmation",
-      "last_seen_at": "2026-12-22T11:33:42+08:00",
+      "last_seen_at": "2026-12-22T23:14:15+08:00",
       "latest_score": 87.1,
       "latest_stage": "trigger",
       "latest_date": "2026-12-21",
@@ -7740,14 +7740,16 @@
       "combined_context_score": 55.0,
       "context_guidance": "环境中性·控制试错",
       "context_guidance_en": "Neutral context · Limit initial risk",
-      "last_seen_at": "2026-12-22T11:33:42+08:00",
+      "last_seen_at": "2026-12-22T23:14:15+08:00",
       "latest_score": 91.3,
       "latest_stage": "trigger",
       "latest_date": "2026-12-21",
       "latest_price": 185.22999573,
       "current_return": -2e-08,
       "outcomes": {},
-      "pricing_status": "ready"
+      "pricing_status": "ready",
+      "latest_macro_context_score": null,
+      "latest_macro_context_label": "宏观数据缺失"
     },
     {
       "id": "US:GD:2026-12-22T113342p0800",
@@ -7774,14 +7776,16 @@
       "combined_context_score": 55.0,
       "context_guidance": "环境中性·控制试错",
       "context_guidance_en": "Neutral context · Limit initial risk",
-      "last_seen_at": "2026-12-22T11:33:42+08:00",
+      "last_seen_at": "2026-12-22T23:14:15+08:00",
       "latest_score": 87.8,
       "latest_stage": "trigger",
       "latest_date": "2026-12-21",
       "latest_price": 374.88000488,
       "current_return": 1e-08,
       "outcomes": {},
-      "pricing_status": "ready"
+      "pricing_status": "ready",
+      "latest_macro_context_score": null,
+      "latest_macro_context_label": "宏观数据缺失"
     },
     {
       "id": "US:ELV:2026-12-22T113342p0800",
@@ -7808,14 +7812,16 @@
       "combined_context_score": 55.0,
       "context_guidance": "环境中性·控制试错",
       "context_guidance_en": "Neutral context · Limit initial risk",
-      "last_seen_at": "2026-12-22T11:33:42+08:00",
+      "last_seen_at": "2026-12-22T23:14:15+08:00",
       "latest_score": 87.4,
       "latest_stage": "trigger",
       "latest_date": "2026-12-21",
       "latest_price": 378.86999512,
       "current_return": -1e-08,
       "outcomes": {},
-      "pricing_status": "ready"
+      "pricing_status": "ready",
+      "latest_macro_context_score": null,
+      "latest_macro_context_label": "宏观数据缺失"
     },
     {
       "id": "US:AIZ:2026-12-22T113342p0800",
@@ -7842,14 +7848,16 @@
       "combined_context_score": 55.0,
       "context_guidance": "环境中性·控制试错",
       "context_guidance_en": "Neutral context · Limit initial risk",
-      "last_seen_at": "2026-12-22T11:33:42+08:00",
+      "last_seen_at": "2026-12-22T23:14:15+08:00",
       "latest_score": 86.5,
       "latest_stage": "trigger",
       "latest_date": "2026-12-21",
       "latest_price": 300.48999023,
       "current_return": -3e-08,
       "outcomes": {},
-      "pricing_status": "ready"
+      "pricing_status": "ready",
+      "latest_macro_context_score": null,
+      "latest_macro_context_label": "宏观数据缺失"
     },
     {
       "id": "US:AAPL:2026-12-22T113342p0800",
@@ -7876,14 +7884,16 @@
       "combined_context_score": 55.0,
       "context_guidance": "环境中性·控制试错",
       "context_guidance_en": "Neutral context · Limit initial risk",
-      "last_seen_at": "2026-12-22T11:33:42+08:00",
+      "last_seen_at": "2026-12-22T23:14:15+08:00",
       "latest_score": 85.5,
       "latest_stage": "trigger",
       "latest_date": "2026-12-21",
       "latest_price": 342.01000977,
       "current_return": 3e-08,
       "outcomes": {},
-      "pricing_status": "ready"
+      "pricing_status": "ready",
+      "latest_macro_context_score": null,
+      "latest_macro_context_label": "宏观数据缺失"
     }
   ]
 }
