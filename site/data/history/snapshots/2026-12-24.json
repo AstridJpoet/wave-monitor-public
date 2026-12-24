@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "runs": [
+    {
+      "published_at": "2026-12-24T10:57:08+08:00",
+      "scan_generated_at": "2026-12-24T02:57:08.592742",
+      "recommendation_count": 2,
+      "recommendations": [
+        {
+          "market": "US",
+          "symbol": "MMM",
+          "monitor_symbol": "MMM",
+          "name": "MMM",
+          "signal_stage": "trigger",
+          "stage_label": "右侧触发",
+          "recommend_score": 91.3,
+          "recommend_label": "优先",
+          "last_date": "2026-12-23",
+          "last_close": 185.48,
+          "pattern": "疑似3浪突破",
+          "wave_level": "中级别",
+          "support": 182.2126,
+          "invalid_below": 159.2901,
+          "target_1": 228.1878,
+          "target_2": 244.4542,
+          "risk_reward": 1.631,
+          "market_context_score": 55.0,
+          "market_context_label": "大盘震荡",
+          "macro_context_score": null,
+          "macro_context_label": "宏观数据缺失",
+          "macro_adjustment": 0.0,
+          "combined_context_score": 55.0,
+          "context_guidance": "环境中性·控制试错",
+          "context_guidance_en": "Neutral context · Limit initial risk"
+        },
+        {
+          "market": "US",
+          "symbol": "AIZ",
+          "monitor_symbol": "AIZ",
+          "name": "Assurant",
+          "signal_stage": "trigger",
+          "stage_label": "右侧触发",
+          "recommend_score": 86.4,
+          "recommend_label": "优先",
+          "last_date": "2026-12-23",
+          "last_close": 303.78,
+          "pattern": "疑似3浪突破",
+          "wave_level": "中级别",
+          "support": 299.7275,
+          "invalid_below": 261.0644,
+          "target_1": 406.4934,
+          "target_2": 440.8283,
+          "risk_reward": 2.405,
+          "market_context_score": 55.0,
+          "market_context_label": "大盘震荡",
+          "macro_context_score": null,
+          "macro_context_label": "宏观数据缺失",
+          "macro_adjustment": 0.0,
+          "combined_context_score": 55.0,
+          "context_guidance": "环境中性·控制试错",
+          "context_guidance_en": "Neutral context · Limit initial risk"
+        }
+      ],
+      "macro_contexts": []
+    }
+  ]
+}
