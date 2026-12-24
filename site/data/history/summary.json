@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T10:57:08+08:00",
+  "updated_at": "2026-12-24T23:03:12+08:00",
   "methodology": {
     "minimum_score": 85.0,
     "eligible_stages": [
@@ -11,7 +11,7 @@
     "win_definition": "forward close return > 0"
   },
   "snapshot_day_count": 108,
-  "snapshot_run_count": 195,
+  "snapshot_run_count": 196,
   "signal_count": 165,
   "tracking_since": "2026-08-10",
   "horizons": [
@@ -71,8 +71,8 @@
   "snapshots": [
     {
       "date": "2026-12-24",
-      "run_count": 1,
-      "latest_published_at": "2026-12-24T10:57:08+08:00",
+      "run_count": 2,
+      "latest_published_at": "2026-12-24T23:03:12+08:00",
       "recommendation_count": 2,
       "path": "./data/history/snapshots/2026-12-24.json"
     },
@@ -852,7 +852,7 @@
       "combined_context_score": 55.0,
       "context_guidance": "环境中性·控制试错",
       "context_guidance_en": "Neutral context · Limit initial risk",
-      "last_seen_at": "2026-12-24T10:57:08+08:00",
+      "last_seen_at": "2026-12-24T23:03:12+08:00",
       "latest_score": 91.3,
       "latest_stage": "trigger",
       "latest_date": "2026-12-23",
@@ -960,7 +960,7 @@
       "combined_context_score": 55.0,
       "context_guidance": "环境中性·控制试错",
       "context_guidance_en": "Neutral context · Limit initial risk",
-      "last_seen_at": "2026-12-24T10:57:08+08:00",
+      "last_seen_at": "2026-12-24T23:03:12+08:00",
       "latest_score": 86.4,
       "latest_stage": "trigger",
       "latest_date": "2026-12-23",
