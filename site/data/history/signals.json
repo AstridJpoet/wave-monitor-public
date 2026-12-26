@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:02:56+08:00",
+  "updated_at": "2026-12-26T10:36:44+08:00",
   "signals": [
     {
       "id": "US:NVDA:2026-08-11T125800p0800",
@@ -254,8 +254,8 @@
       "latest_score": 85.8,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 44.13000107,
-      "current_return": -0.44462621,
+      "latest_price": 43.43000031,
+      "current_return": -0.45343569,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -438,8 +438,8 @@
       "latest_score": 85.4,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 116.51000214,
-      "current_return": 0.07066718,
+      "latest_price": 114.19999695,
+      "current_return": 0.04943941,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1586,8 +1586,8 @@
       "latest_score": 85.0,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 12.43999958,
-      "current_return": -0.36498216,
+      "latest_price": 12.30000019,
+      "current_return": -0.37212863,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1632,8 +1632,8 @@
       "latest_score": 93.7,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 44.13000107,
-      "current_return": -0.43314064,
+      "latest_price": 43.43000031,
+      "current_return": -0.4421323,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1678,8 +1678,8 @@
       "latest_score": 88.7,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 68.59999847,
-      "current_return": -0.4306109,
+      "latest_price": 67.02999878,
+      "current_return": -0.44364211,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1770,8 +1770,8 @@
       "latest_score": 87.0,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 36.65999985,
-      "current_return": 0.03852691,
+      "latest_price": 36.75999832,
+      "current_return": 0.04135973,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1816,8 +1816,8 @@
       "latest_score": 85.4,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 233.57000732,
-      "current_return": -0.23921043,
+      "latest_price": 226.83999634,
+      "current_return": -0.26113157,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1908,8 +1908,8 @@
       "latest_score": 87.9,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 13.94999981,
-      "current_return": -0.09001958,
+      "latest_price": 13.93999958,
+      "current_return": -0.09067191,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -1954,8 +1954,8 @@
       "latest_score": 89.4,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 55.47000122,
-      "current_return": -0.62560744,
+      "latest_price": 54.27999878,
+      "current_return": -0.63363932,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2000,8 +2000,8 @@
       "latest_score": 86.4,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 21.78000069,
-      "current_return": -0.36686045,
+      "latest_price": 21.30999947,
+      "current_return": -0.38052327,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -2184,8 +2184,8 @@
       "latest_score": 89.6,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 30.77000046,
-      "current_return": -0.11351194,
+      "latest_price": 30.82999992,
+      "current_return": -0.11178335,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -3214,8 +3214,8 @@
       "latest_score": 88.2,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 42.97999954,
-      "current_return": 0.03866601,
+      "latest_price": 42.90000153,
+      "current_return": 0.03673276,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4253,8 +4253,8 @@
       "latest_score": 87.6,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 138.97000122,
-      "current_return": -0.37352927,
+      "latest_price": 135.66000366,
+      "current_return": -0.3884506,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4522,8 +4522,8 @@
       "latest_score": 90.9,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 233.57000732,
-      "current_return": -0.23195552,
+      "latest_price": 226.83999634,
+      "current_return": -0.2540857,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -4897,8 +4897,8 @@
       "latest_score": 86.6,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 42.97999954,
-      "current_return": 0.05214197,
+      "latest_price": 42.90000153,
+      "current_return": 0.05018364,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -6261,8 +6261,8 @@
       "latest_score": 85.7,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 36.65999985,
-      "current_return": 0.04772792,
+      "latest_price": 36.75999832,
+      "current_return": 0.05058583,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7476,8 +7476,8 @@
       "latest_score": 86.7,
       "latest_stage": "trigger",
       "latest_date": "2026-12-25",
-      "latest_price": 65.33000183,
-      "current_return": -0.08231491,
+      "latest_price": 65.94999695,
+      "current_return": -0.07360589,
       "outcomes": {
         "d5": {
           "sessions": 5,
@@ -7905,7 +7905,7 @@
       "combined_context_score": 55.0,
       "context_guidance": "环境中性·控制试错",
       "context_guidance_en": "Neutral context · Limit initial risk",
-      "last_seen_at": "2026-12-25T23:02:56+08:00",
+      "last_seen_at": "2026-12-26T10:36:44+08:00",
       "latest_score": 89.4,
       "latest_stage": "trigger",
       "latest_date": "2026-12-24",
@@ -7977,7 +7977,7 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-25T23:02:56+08:00",
+      "last_seen_at": "2026-12-26T10:36:44+08:00",
       "latest_score": 91.6,
       "latest_stage": "trigger",
       "latest_date": "2026-12-24",
@@ -8013,7 +8013,7 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-25T23:02:56+08:00",
+      "last_seen_at": "2026-12-26T10:36:44+08:00",
       "latest_score": 89.3,
       "latest_stage": "trigger",
       "latest_date": "2026-12-24",
@@ -8049,7 +8049,7 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-25T23:02:56+08:00",
+      "last_seen_at": "2026-12-26T10:36:44+08:00",
       "latest_score": 88.7,
       "latest_stage": "trigger",
       "latest_date": "2026-12-24",
@@ -8085,7 +8085,7 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-25T23:02:56+08:00",
+      "last_seen_at": "2026-12-26T10:36:44+08:00",
       "latest_score": 88.2,
       "latest_stage": "trigger",
       "latest_date": "2026-12-24",
@@ -8121,7 +8121,7 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-25T23:02:56+08:00",
+      "last_seen_at": "2026-12-26T10:36:44+08:00",
       "latest_score": 87.1,
       "latest_stage": "trigger",
       "latest_date": "2026-12-24",
@@ -8157,7 +8157,7 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-25T23:02:56+08:00",
+      "last_seen_at": "2026-12-26T10:36:44+08:00",
       "latest_score": 86.3,
       "latest_stage": "trigger",
       "latest_date": "2026-12-24",
@@ -8193,7 +8193,7 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-25T23:02:56+08:00",
+      "last_seen_at": "2026-12-26T10:36:44+08:00",
       "latest_score": 85.9,
       "latest_stage": "trigger",
       "latest_date": "2026-12-24",
@@ -8229,7 +8229,7 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-25T23:02:56+08:00",
+      "last_seen_at": "2026-12-26T10:36:44+08:00",
       "latest_score": 85.8,
       "latest_stage": "trigger",
       "latest_date": "2026-12-24",
@@ -8265,7 +8265,7 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-25T23:02:56+08:00",
+      "last_seen_at": "2026-12-26T10:36:44+08:00",
       "latest_score": 85.7,
       "latest_stage": "trigger",
       "latest_date": "2026-12-24",
