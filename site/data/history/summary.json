@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T12:25:30+08:00",
+  "updated_at": "2026-12-29T23:58:16+08:00",
   "methodology": {
     "minimum_score": 85.0,
     "eligible_stages": [
@@ -11,7 +11,7 @@
     "win_definition": "forward close return > 0"
   },
   "snapshot_day_count": 111,
-  "snapshot_run_count": 201,
+  "snapshot_run_count": 202,
   "signal_count": 180,
   "tracking_since": "2026-08-10",
   "horizons": [
@@ -71,8 +71,8 @@
   "snapshots": [
     {
       "date": "2026-12-29",
-      "run_count": 2,
-      "latest_published_at": "2026-12-29T12:25:30+08:00",
+      "run_count": 3,
+      "latest_published_at": "2026-12-29T23:58:16+08:00",
       "recommendation_count": 8,
       "path": "./data/history/snapshots/2026-12-29.json"
     },
@@ -873,14 +873,16 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-29T12:25:30+08:00",
+      "last_seen_at": "2026-12-29T23:58:16+08:00",
       "latest_score": 90.4,
       "latest_stage": "trigger",
       "latest_date": "2026-12-28",
       "latest_price": 56.93000031,
       "current_return": 1e-08,
       "outcomes": {},
-      "pricing_status": "ready"
+      "pricing_status": "ready",
+      "latest_macro_context_score": null,
+      "latest_macro_context_label": "宏观数据缺失"
     },
     {
       "id": "US:APH:2026-12-29T122530p0800",
@@ -907,14 +909,16 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-29T12:25:30+08:00",
+      "last_seen_at": "2026-12-29T23:58:16+08:00",
       "latest_score": 88.1,
       "latest_stage": "trigger",
       "latest_date": "2026-12-28",
       "latest_price": 79.0,
       "current_return": 0.0,
       "outcomes": {},
-      "pricing_status": "ready"
+      "pricing_status": "ready",
+      "latest_macro_context_score": null,
+      "latest_macro_context_label": "宏观数据缺失"
     },
     {
       "id": "US:JNJ:2026-12-29T020603p0800",
@@ -941,7 +945,7 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-29T12:25:30+08:00",
+      "last_seen_at": "2026-12-29T23:58:16+08:00",
       "latest_score": 93.9,
       "latest_stage": "trigger",
       "latest_date": "2026-12-28",
@@ -977,7 +981,7 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-29T12:25:30+08:00",
+      "last_seen_at": "2026-12-29T23:58:16+08:00",
       "latest_score": 91.0,
       "latest_stage": "trigger",
       "latest_date": "2026-12-28",
@@ -1189,7 +1193,7 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-29T12:25:30+08:00",
+      "last_seen_at": "2026-12-29T23:58:16+08:00",
       "latest_score": 88.0,
       "latest_stage": "trigger",
       "latest_date": "2026-12-28",
@@ -1261,7 +1265,7 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-29T12:25:30+08:00",
+      "last_seen_at": "2026-12-29T23:58:16+08:00",
       "latest_score": 88.1,
       "latest_stage": "trigger",
       "latest_date": "2026-12-28",
@@ -1297,7 +1301,7 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-29T12:25:30+08:00",
+      "last_seen_at": "2026-12-29T23:58:16+08:00",
       "latest_score": 85.0,
       "latest_stage": "trigger",
       "latest_date": "2026-12-28",
@@ -1369,7 +1373,7 @@
       "combined_context_score": 65.0,
       "context_guidance": "环境配合·按技术位执行",
       "context_guidance_en": "Context aligned · Follow technical levels",
-      "last_seen_at": "2026-12-29T12:25:30+08:00",
+      "last_seen_at": "2026-12-29T23:58:16+08:00",
       "latest_score": 89.1,
       "latest_stage": "trigger",
       "latest_date": "2026-12-28",
