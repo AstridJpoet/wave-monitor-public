@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "runs": [
+    {
+      "published_at": "2026-12-30T11:01:34+08:00",
+      "scan_generated_at": "2026-12-30T03:01:34.357684",
+      "recommendation_count": 1,
+      "recommendations": [
+        {
+          "market": "US",
+          "symbol": "JNJ",
+          "monitor_symbol": "JNJ",
+          "name": "JNJ",
+          "signal_stage": "trigger",
+          "stage_label": "右侧触发",
+          "recommend_score": 85.4,
+          "recommend_label": "优先",
+          "last_date": "2026-12-29",
+          "last_close": 259.8,
+          "pattern": "4浪回踩候选",
+          "wave_level": "大级别",
+          "support": 258.9504,
+          "invalid_below": 244.5775,
+          "target_1": 284.3321,
+          "target_2": 325.3946,
+          "risk_reward": 1.612,
+          "market_context_score": 50.0,
+          "market_context_label": "大盘震荡",
+          "macro_context_score": null,
+          "macro_context_label": "宏观数据缺失",
+          "macro_adjustment": 0.0,
+          "combined_context_score": 50.0,
+          "context_guidance": "环境偏弱·等待强确认",
+          "context_guidance_en": "Weak context · Wait for stronger confirmation"
+        }
+      ],
+      "macro_contexts": []
+    }
+  ]
+}
