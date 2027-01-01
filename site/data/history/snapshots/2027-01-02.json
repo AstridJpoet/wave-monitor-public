@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "runs": [
+    {
+      "published_at": "2027-01-02T00:02:09+08:00",
+      "scan_generated_at": "2027-01-01T16:02:09.660548",
+      "recommendation_count": 0,
+      "recommendations": [],
+      "macro_contexts": []
+    }
+  ]
+}
