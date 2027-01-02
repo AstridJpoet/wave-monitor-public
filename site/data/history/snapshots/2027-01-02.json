@@ -8,6 +8,13 @@
       "recommendation_count": 0,
       "recommendations": [],
       "macro_contexts": []
+    },
+    {
+      "published_at": "2027-01-02T10:56:08+08:00",
+      "scan_generated_at": "2027-01-02T02:56:08.574196",
+      "recommendation_count": 0,
+      "recommendations": [],
+      "macro_contexts": []
     }
   ]
 }
